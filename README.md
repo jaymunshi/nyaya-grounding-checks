@@ -27,6 +27,7 @@ Licence: code under Apache-2.0 (`checks/LICENSE`). Benchmarks, prompts, labels a
 | `prompts/` | Every prompt template, copied verbatim from the scripts, and all 160 temporal prompts exactly as the models received them (the rendered finance prompts are withheld with the benchmark). See `prompts/README.md`. |
 | `analysis/` | Scripts that recompute the paper's numbers from the files above, and `figures/` for Figures 1 to 3. |
 | `preregistration/` | The three pre-specified analyses, verbatim, with what fixes their dates. |
+| `supplementary/` | `Supplementary_material.pdf`: the paper's Supplementary material (methods, full tables, the labeling rubric and the pre-registrations). |
 | `MANIFEST.txt` | Every file with its size and SHA-256. |
 
 ## Tables and figures
