@@ -1,0 +1,36 @@
+{
+  "n": 150,
+  "note": "post-hoc",
+  "A_rule_vs_typed_facts": {
+    "raw": 65.33,
+    "raw_rules": 23.33,
+    "nyaya": 28.0,
+    "nyaya_rules": 8.67,
+    "nyaya_rules_vs_raw_rules": [
+      -14.67,
+      -22.67,
+      -7.33
+    ],
+    "nyaya_vs_raw": [
+      -37.33,
+      -47.35,
+      -26.0
+    ]
+  },
+  "B_generic_vs_record": {
+    "raw": 8.67,
+    "raw_rules": 0.67,
+    "nyaya": 9.33,
+    "nyaya_rules": 3.33,
+    "nyaya_rules_vs_raw_rules": [
+      2.67,
+      0.67,
+      5.33
+    ],
+    "nyaya_vs_raw": [
+      0.67,
+      -5.33,
+      7.33
+    ]
+  }
+}

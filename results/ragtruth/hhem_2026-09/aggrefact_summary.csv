@@ -1,0 +1,12 @@
+dataset,n,hallucinated,bacc_at_0.5,best_bacc,best_threshold
+AggreFact-CNN,558,57,62.92,71.75,0.90
+AggreFact-XSum,558,273,70.56,70.56,0.50
+ClaimVerify,1088,299,73.63,74.33,0.60
+ExpertQA,3702,731,57.68,57.99,0.55
+FactCheck-GPT,1566,1190,71.85,73.63,0.20
+Lfqa,1911,790,83.41,85.65,0.80
+RAGTruth,16371,1269,73.33,74.49,0.70
+Reveal,1710,1310,86.65,88.03,0.75
+TofuEval-MediaS,726,172,67.90,70.61,0.90
+TofuEval-MeetB,772,150,72.08,73.39,0.80
+Wice,358,247,76.61,76.84,0.40

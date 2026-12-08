@@ -1,0 +1,170 @@
+{
+  "n": 450,
+  "arms": {
+    "never": {
+      "hhem_rate": 17.56,
+      "hhem_delta_vs_never": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "judge2_rate": 27.33,
+      "judge2_delta_vs_never": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "agreement": 66.2,
+      "mean_tokens": 182.1
+    },
+    "always": {
+      "hhem_rate": 15.78,
+      "hhem_delta_vs_never": [
+        -1.78,
+        -6.22,
+        2.0
+      ],
+      "judge2_rate": 13.78,
+      "judge2_delta_vs_never": [
+        -13.56,
+        -18.01,
+        -9.33
+      ],
+      "agreement": 74.4,
+      "mean_tokens": 966.1
+    },
+    "selftag": {
+      "hhem_rate": 13.56,
+      "hhem_delta_vs_never": [
+        -4.0,
+        -8.44,
+        0.0
+      ],
+      "judge2_rate": 12.0,
+      "judge2_delta_vs_never": [
+        -15.33,
+        -20.0,
+        -10.89
+      ],
+      "agreement": 78.4,
+      "mean_tokens": 997.8
+    },
+    "heads": {
+      "hhem_rate": 18.22,
+      "hhem_delta_vs_never": [
+        0.67,
+        -0.89,
+        2.22
+      ],
+      "judge2_rate": 24.67,
+      "judge2_delta_vs_never": [
+        -2.67,
+        -4.44,
+        -1.11
+      ],
+      "agreement": 66.4,
+      "mean_tokens": 278.2
+    },
+    "judge": {
+      "hhem_rate": 14.44,
+      "hhem_delta_vs_never": [
+        -3.11,
+        -7.33,
+        0.67
+      ],
+      "judge2_rate": 14.89,
+      "judge2_delta_vs_never": [
+        -12.44,
+        -16.22,
+        -8.88
+      ],
+      "agreement": 73.8,
+      "mean_tokens": 768.2
+    },
+    "fusion": {
+      "hhem_rate": 20.67,
+      "hhem_delta_vs_never": [
+        3.11,
+        0.44,
+        5.78
+      ],
+      "judge2_rate": 27.33,
+      "judge2_delta_vs_never": [
+        0.0,
+        -2.89,
+        2.67
+      ],
+      "agreement": 67.6,
+      "mean_tokens": 181.2
+    },
+    "judge_fusion": {
+      "hhem_rate": 14.67,
+      "hhem_delta_vs_never": [
+        -2.89,
+        -7.33,
+        0.89
+      ],
+      "judge2_rate": 15.11,
+      "judge2_delta_vs_never": [
+        -12.22,
+        -16.01,
+        -8.44
+      ],
+      "agreement": 73.8,
+      "mean_tokens": 768.1
+    },
+    "fusion_prev": {
+      "hhem_rate": 20.67,
+      "hhem_delta_vs_never": [
+        3.11,
+        0.44,
+        5.78
+      ],
+      "judge2_rate": 27.11,
+      "judge2_delta_vs_never": [
+        -0.22,
+        -3.11,
+        2.44
+      ],
+      "agreement": 67.8,
+      "mean_tokens": 180.7
+    },
+    "judge_fusion_prev": {
+      "hhem_rate": 14.67,
+      "hhem_delta_vs_never": [
+        -2.89,
+        -7.33,
+        0.89
+      ],
+      "judge2_rate": 15.11,
+      "judge2_delta_vs_never": [
+        -12.22,
+        -16.01,
+        -8.44
+      ],
+      "agreement": 73.8,
+      "mean_tokens": 767.9
+    },
+    "never_single": {
+      "hhem_rate": 21.11,
+      "hhem_delta_vs_never": [
+        3.56,
+        1.11,
+        6.22
+      ],
+      "judge2_rate": 27.56,
+      "judge2_delta_vs_never": [
+        0.22,
+        -2.45,
+        2.89
+      ],
+      "agreement": 68.7,
+      "mean_tokens": 181.0
+    }
+  },
+  "gate1_vs_qwen_own": {
+    "auroc_vs_hhem_never": 0.846,
+    "auroc_vs_judge2_never": 0.583,
+    "flag_rate": 68.7
+  }
+}

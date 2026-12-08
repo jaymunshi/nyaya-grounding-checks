@@ -1,0 +1,59 @@
+{
+  "n": 150,
+  "arms": {
+    "raw": {
+      "judge27_halluc": 36.0,
+      "hhem_halluc": 51.33,
+      "nyaya_check_fail": 55.33,
+      "mean_chars": 1094.7,
+      "judge27_delta_vs_raw": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "raw_rules": {
+      "judge27_halluc": 10.67,
+      "hhem_halluc": 37.33,
+      "nyaya_check_fail": 44.0,
+      "mean_chars": 1055.4,
+      "judge27_delta_vs_raw": [
+        -25.33,
+        -33.33,
+        -17.33
+      ]
+    },
+    "nyaya": {
+      "judge27_halluc": 54.67,
+      "hhem_halluc": 54.0,
+      "nyaya_check_fail": 70.67,
+      "mean_chars": 1111.6,
+      "judge27_delta_vs_raw": [
+        18.67,
+        6.67,
+        29.33
+      ]
+    },
+    "nyaya_rules": {
+      "judge27_halluc": 54.0,
+      "hhem_halluc": 35.33,
+      "nyaya_check_fail": 68.67,
+      "mean_chars": 1098.1,
+      "judge27_delta_vs_raw": [
+        18.0,
+        6.67,
+        28.0
+      ]
+    }
+  },
+  "primary_nyaya_rules_vs_raw_rules": [
+    43.33,
+    34.0,
+    52.0
+  ],
+  "structure_without_rules_nyaya_vs_raw": [
+    18.67,
+    6.67,
+    29.33
+  ]
+}

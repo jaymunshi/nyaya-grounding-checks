@@ -1,0 +1,74 @@
+[
+ {
+  "id": "10710",
+  "task": "Data2txt",
+  "single_eq_loop": true,
+  "single_eq_never_batched": false,
+  "loop_eq_fusion_eval5": true,
+  "len_single_loop_never": [
+   1109,
+   1109,
+   1124
+  ]
+ },
+ {
+  "id": "7296",
+  "task": "Data2txt",
+  "single_eq_loop": true,
+  "single_eq_never_batched": false,
+  "loop_eq_fusion_eval5": true,
+  "len_single_loop_never": [
+   1052,
+   1052,
+   1189
+  ]
+ },
+ {
+  "id": "7596",
+  "task": "Data2txt",
+  "single_eq_loop": true,
+  "single_eq_never_batched": false,
+  "loop_eq_fusion_eval5": true,
+  "len_single_loop_never": [
+   1101,
+   1101,
+   1114
+  ]
+ },
+ {
+  "id": "7320",
+  "task": "Data2txt",
+  "single_eq_loop": true,
+  "single_eq_never_batched": false,
+  "loop_eq_fusion_eval5": true,
+  "len_single_loop_never": [
+   1208,
+   1208,
+   1257
+  ]
+ },
+ {
+  "id": "7980",
+  "task": "Data2txt",
+  "single_eq_loop": true,
+  "single_eq_never_batched": false,
+  "loop_eq_fusion_eval5": true,
+  "len_single_loop_never": [
+   1075,
+   1075,
+   1086
+  ]
+ },
+ {
+  "id": "6408",
+  "task": "Data2txt",
+  "single_eq_loop": true,
+  "single_eq_never_batched": false,
+  "loop_eq_fusion_eval5": true,
+  "len_single_loop_never": [
+   1142,
+   1142,
+   1096
+  ]
+ }
+]

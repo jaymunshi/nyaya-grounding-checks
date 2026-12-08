@@ -1,0 +1,162 @@
+{
+  "n": 450,
+  "arms": {
+    "never": {
+      "hhem_hallucination_rate": 17.56,
+      "delta_vs_never": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "nyaya_fail_rate_data2txt": 57.33,
+      "mean_tokens": 182.1,
+      "per_task_rate": {
+        "Data2txt": 48.0,
+        "QA": 3.33,
+        "Summary": 1.33
+      }
+    },
+    "always": {
+      "hhem_hallucination_rate": 15.78,
+      "delta_vs_never": [
+        -1.78,
+        -6.0,
+        2.45
+      ],
+      "nyaya_fail_rate_data2txt": 74.0,
+      "mean_tokens": 966.1,
+      "per_task_rate": {
+        "Data2txt": 35.33,
+        "QA": 2.67,
+        "Summary": 9.33
+      }
+    },
+    "selftag": {
+      "hhem_hallucination_rate": 13.56,
+      "delta_vs_never": [
+        -4.0,
+        -7.78,
+        0.0
+      ],
+      "nyaya_fail_rate_data2txt": 64.67,
+      "mean_tokens": 997.8,
+      "per_task_rate": {
+        "Data2txt": 28.0,
+        "QA": 4.67,
+        "Summary": 8.0
+      }
+    },
+    "heads": {
+      "hhem_hallucination_rate": 18.22,
+      "delta_vs_never": [
+        0.67,
+        -0.89,
+        2.22
+      ],
+      "nyaya_fail_rate_data2txt": 60.0,
+      "mean_tokens": 278.2,
+      "per_task_rate": {
+        "Data2txt": 48.0,
+        "QA": 2.67,
+        "Summary": 4.0
+      }
+    },
+    "judge": {
+      "hhem_hallucination_rate": 14.44,
+      "delta_vs_never": [
+        -3.11,
+        -6.89,
+        1.11
+      ],
+      "nyaya_fail_rate_data2txt": 74.0,
+      "mean_tokens": 768.2,
+      "per_task_rate": {
+        "Data2txt": 35.33,
+        "QA": 3.33,
+        "Summary": 4.67
+      }
+    },
+    "fusion": {
+      "hhem_hallucination_rate": 20.67,
+      "delta_vs_never": [
+        3.11,
+        0.44,
+        6.0
+      ],
+      "nyaya_fail_rate_data2txt": 58.0,
+      "mean_tokens": 181.2,
+      "per_task_rate": {
+        "Data2txt": 54.67,
+        "QA": 4.67,
+        "Summary": 2.67
+      }
+    },
+    "judge_fusion": {
+      "hhem_hallucination_rate": 14.67,
+      "delta_vs_never": [
+        -2.89,
+        -6.89,
+        0.89
+      ],
+      "nyaya_fail_rate_data2txt": 74.0,
+      "mean_tokens": 768.1,
+      "per_task_rate": {
+        "Data2txt": 35.33,
+        "QA": 4.0,
+        "Summary": 4.67
+      }
+    },
+    "fusion_prev": {
+      "hhem_hallucination_rate": 20.67,
+      "delta_vs_never": [
+        3.11,
+        0.44,
+        5.78
+      ],
+      "nyaya_fail_rate_data2txt": 58.0,
+      "mean_tokens": 180.7,
+      "per_task_rate": {
+        "Data2txt": 54.67,
+        "QA": 4.67,
+        "Summary": 2.67
+      }
+    },
+    "judge_fusion_prev": {
+      "hhem_hallucination_rate": 14.67,
+      "delta_vs_never": [
+        -2.89,
+        -6.67,
+        1.11
+      ],
+      "nyaya_fail_rate_data2txt": 74.0,
+      "mean_tokens": 767.9,
+      "per_task_rate": {
+        "Data2txt": 35.33,
+        "QA": 4.0,
+        "Summary": 4.67
+      }
+    },
+    "never_single": {
+      "hhem_hallucination_rate": 21.11,
+      "delta_vs_never": [
+        3.56,
+        0.89,
+        6.22
+      ],
+      "nyaya_fail_rate_data2txt": 58.0,
+      "mean_tokens": 181.0,
+      "per_task_rate": {
+        "Data2txt": 56.67,
+        "QA": 4.67,
+        "Summary": 2.0
+      }
+    }
+  },
+  "triggered": {
+    "selftag": 82.0,
+    "heads": 8.0,
+    "judge": 68.7,
+    "fusion": 6.0,
+    "fusion_prev": 3.8
+  }
+}

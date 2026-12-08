@@ -1,0 +1,27 @@
+# Model revisions (Hugging Face commit hashes)
+
+## Recorded at download (2026-10-20), cross-family replication
+allenai/OLMo-2-0425-1B-Instruct 48d788eca847d4d7548f375ad03d3c9312f6139e
+allenai/OLMo-2-1124-7B-Instruct 470b1fba1ae01581f270116362ee4aa1b97f4c84
+allenai/OLMo-2-1124-13B-Instruct 3a5c85baefbb1896a54d56fe2e76c0395627ddf4
+allenai/OLMo-2-0325-32B-Instruct b96024342a77a69aa0dda815c3454a671f477463
+google/gemma-3-1b-it dcc83ea841ab6100d6b47a070329e1ba4cf78752
+google/gemma-3-4b-it 093f9f388b31de276ce2de164bdc2081324b9767
+google/gemma-3-12b-it 96b6f1eccf38110c56df3a15bffe176da04bfd80
+google/gemma-3-27b-it 005ad3404e59d6023443cb575daa05336842228a
+zai-org/GLM-4-32B-0414 077b5c2f5c43bd3239fd605a0600229e8facbd4a
+mistralai/Mistral-Small-3.1-24B-Instruct-2503 68faf511d618ef198fef186659617cfd2eb8e33a
+
+## Recorded in the download log (2026-10-14), RAGTruth checker comparison
+jaredpalmer/kev-27b 28be62e9c5ae0471bda2b7c636a55224b4f4b887
+
+## NOT recorded at download: Qwen models (finance and temporal runs, 2026-10-14 to 2026-10-15)
+# These were downloaded as the current main branch without saving the hash. The hashes below are the head of main
+# on the run dates, read from each repository's public commit history on 2026-11-22. No commit landed on any of
+# them between the downloads and the runs. Qwen3.8-27B has two later commits (2026-11-05 and 2026-11-07), so its
+# current main is NOT the revision used.
+Qwen/Qwen3.5-0.8B 2fc06364715b967f1860aea9cf38778875588b17
+Qwen/Qwen3.5-2B 15852e8c16360a2fea060d615a32b45270f8a8fc
+Qwen/Qwen3.5-4B 851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a
+Qwen/Qwen3.5-9B c202236235762e1c871ad0ccb60c8ee5ba337b9a
+Qwen/Qwen3.8-27B 1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0

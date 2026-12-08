@@ -1,0 +1,43 @@
+{
+  "n_responses": 600,
+  "base_rate": 38.5,
+  "by_task": {
+    "ALL": {
+      "head_auroc": 0.796,
+      "hhem_auroc": 0.833,
+      "head_bacc_train_thr": 71.45,
+      "hhem_bacc_0.5": 70.69,
+      "head_bacc_oracle": 74.19,
+      "hhem_bacc_oracle": 77.14
+    },
+    "Data2txt": {
+      "head_auroc": 0.741,
+      "hhem_auroc": 0.592,
+      "head_bacc_train_thr": 60.11,
+      "hhem_bacc_0.5": 55.47,
+      "head_bacc_oracle": 70.04,
+      "hhem_bacc_oracle": 60.75
+    },
+    "QA": {
+      "head_auroc": 0.819,
+      "hhem_auroc": 0.891,
+      "head_bacc_train_thr": 75.0,
+      "hhem_bacc_0.5": 74.4,
+      "head_bacc_oracle": 76.59,
+      "hhem_bacc_oracle": 84.63
+    },
+    "Summary": {
+      "head_auroc": 0.668,
+      "hhem_auroc": 0.763,
+      "head_bacc_train_thr": 59.56,
+      "hhem_bacc_0.5": 64.37,
+      "head_bacc_oracle": 62.63,
+      "hhem_bacc_oracle": 69.85
+    }
+  },
+  "auroc_delta_head_minus_hhem": [
+    -0.037,
+    -0.072,
+    -0.004
+  ]
+}

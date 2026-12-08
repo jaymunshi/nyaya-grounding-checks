@@ -1,0 +1,16 @@
+{
+  "layer": "L14",
+  "C": 0.01,
+  "dev_auroc": 0.809,
+  "test_sentence_auroc": 0.828,
+  "test_response_bacc_at_train_thr": 71.45,
+  "hhem_ref_best_thr": 77.1,
+  "per_task_sentence_auroc": {
+    "Data2txt": 0.85,
+    "QA": 0.802,
+    "Summary": 0.782
+  },
+  "n_test_sentences": 3866,
+  "gate_threshold": 0.7,
+  "gate": "PASS"
+}

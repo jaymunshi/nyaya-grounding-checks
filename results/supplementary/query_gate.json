@@ -1,0 +1,18 @@
+{
+  "layer": 32,
+  "C": 0.01,
+  "cv_auroc": 0.782,
+  "test_auroc": 0.852,
+  "spearman_vs_rate": 0.68,
+  "per_task_auroc": {
+    "Data2txt": 0.483,
+    "QA": 0.596,
+    "Summary": 0.676
+  },
+  "flag_rate_test": 0.687,
+  "n_train": 1500,
+  "n_test": 450,
+  "risky_share_test": 0.536,
+  "gate_threshold": 0.65,
+  "gate": "PASS"
+}

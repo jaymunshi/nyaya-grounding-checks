@@ -1,0 +1,35 @@
+{
+  "n": 450,
+  "fusion": {
+    "intervened_prompts": 27,
+    "rate": 20.67,
+    "never_single_rate": 21.11,
+    "delta": [
+      -0.44,
+      -1.33,
+      0.44
+    ],
+    "on_intervened": {
+      "fixed": 3,
+      "broken": 1,
+      "unchanged": 23
+    },
+    "extra_tokens_mean": 0.3
+  },
+  "fusion_prev": {
+    "intervened_prompts": 17,
+    "rate": 20.67,
+    "never_single_rate": 21.11,
+    "delta": [
+      -0.44,
+      -1.33,
+      0.23
+    ],
+    "on_intervened": {
+      "fixed": 3,
+      "broken": 1,
+      "unchanged": 13
+    },
+    "extra_tokens_mean": -0.2
+  }
+}

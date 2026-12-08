@@ -1,0 +1,160 @@
+{
+  "n": 450,
+  "arms": {
+    "never": {
+      "minicheck_rate": 44.22,
+      "delta_vs_never": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "per_task": {
+        "Data2txt": 76.67,
+        "QA": 32.0,
+        "Summary": 24.0
+      },
+      "mean_tokens": 182.1
+    },
+    "always": {
+      "minicheck_rate": 52.89,
+      "delta_vs_never": [
+        8.67,
+        3.78,
+        13.11
+      ],
+      "per_task": {
+        "Data2txt": 83.33,
+        "QA": 32.0,
+        "Summary": 43.33
+      },
+      "mean_tokens": 966.1
+    },
+    "selftag": {
+      "minicheck_rate": 49.11,
+      "delta_vs_never": [
+        4.89,
+        -0.22,
+        9.56
+      ],
+      "per_task": {
+        "Data2txt": 78.67,
+        "QA": 28.67,
+        "Summary": 40.0
+      },
+      "mean_tokens": 997.8
+    },
+    "heads": {
+      "minicheck_rate": 46.22,
+      "delta_vs_never": [
+        2.0,
+        0.44,
+        3.78
+      ],
+      "per_task": {
+        "Data2txt": 78.67,
+        "QA": 30.67,
+        "Summary": 29.33
+      },
+      "mean_tokens": 278.2
+    },
+    "judge": {
+      "minicheck_rate": 49.56,
+      "delta_vs_never": [
+        5.33,
+        1.33,
+        9.33
+      ],
+      "per_task": {
+        "Data2txt": 83.33,
+        "QA": 35.33,
+        "Summary": 30.0
+      },
+      "mean_tokens": 768.2
+    },
+    "fusion": {
+      "minicheck_rate": 45.33,
+      "delta_vs_never": [
+        1.11,
+        -1.56,
+        3.78
+      ],
+      "per_task": {
+        "Data2txt": 78.67,
+        "QA": 31.33,
+        "Summary": 26.0
+      },
+      "mean_tokens": 181.2
+    },
+    "judge_fusion": {
+      "minicheck_rate": 50.22,
+      "delta_vs_never": [
+        6.0,
+        1.78,
+        10.0
+      ],
+      "per_task": {
+        "Data2txt": 83.33,
+        "QA": 34.67,
+        "Summary": 32.67
+      },
+      "mean_tokens": 768.1
+    },
+    "fusion_prev": {
+      "minicheck_rate": 45.11,
+      "delta_vs_never": [
+        0.89,
+        -1.78,
+        3.56
+      ],
+      "per_task": {
+        "Data2txt": 78.0,
+        "QA": 31.33,
+        "Summary": 26.0
+      },
+      "mean_tokens": 180.7
+    },
+    "judge_fusion_prev": {
+      "minicheck_rate": 50.22,
+      "delta_vs_never": [
+        6.0,
+        1.78,
+        10.0
+      ],
+      "per_task": {
+        "Data2txt": 83.33,
+        "QA": 34.67,
+        "Summary": 32.67
+      },
+      "mean_tokens": 767.9
+    },
+    "never_single": {
+      "minicheck_rate": 45.33,
+      "delta_vs_never": [
+        1.11,
+        -1.56,
+        3.78
+      ],
+      "per_task": {
+        "Data2txt": 78.0,
+        "QA": 32.0,
+        "Summary": 26.0
+      },
+      "mean_tokens": 181.0
+    }
+  },
+  "fusion_vs_never_single": [
+    0.0,
+    -0.89,
+    0.89
+  ],
+  "fusion_prev_vs_never_single": [
+    -0.22,
+    -1.11,
+    0.44
+  ],
+  "judge_vs_always": [
+    -3.33,
+    -6.0,
+    -0.44
+  ]
+}

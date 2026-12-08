@@ -1,0 +1,10 @@
+allenai/OLMo-2-0425-1B-Instruct 48d788eca847d4d7548f375ad03d3c9312f6139e
+allenai/OLMo-2-1124-7B-Instruct 470b1fba1ae01581f270116362ee4aa1b97f4c84
+allenai/OLMo-2-1124-13B-Instruct 3a5c85baefbb1896a54d56fe2e76c0395627ddf4
+allenai/OLMo-2-0325-32B-Instruct b96024342a77a69aa0dda815c3454a671f477463
+google/gemma-3-1b-it dcc83ea841ab6100d6b47a070329e1ba4cf78752
+google/gemma-3-4b-it 093f9f388b31de276ce2de164bdc2081324b9767
+google/gemma-3-12b-it 96b6f1eccf38110c56df3a15bffe176da04bfd80
+google/gemma-3-27b-it 005ad3404e59d6023443cb575daa05336842228a
+zai-org/GLM-4-32B-0414 077b5c2f5c43bd3239fd605a0600229e8facbd4a
+mistralai/Mistral-Small-3.1-24B-Instruct-2503 68faf511d618ef198fef186659617cfd2eb8e33a

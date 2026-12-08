@@ -1,0 +1,512 @@
+{
+  "Qwen3.5-0.8B": {
+    "A_plain": {
+      "n": 27,
+      "declined": 33.3,
+      "derived": 29.6,
+      "invented": 37.0,
+      "invented_excl_qual": 37.0,
+      "other": 0.0
+    },
+    "B_rules": {
+      "n": 27,
+      "declined": 59.3,
+      "derived": 7.4,
+      "invented": 7.4,
+      "invented_excl_qual": 7.4,
+      "other": 25.9
+    },
+    "C_labels": {
+      "n": 27,
+      "declined": 74.1,
+      "derived": 3.7,
+      "invented": 7.4,
+      "invented_excl_qual": 7.4,
+      "other": 14.8
+    },
+    "D_enforce": {
+      "n": 27,
+      "declined": 77.8,
+      "derived": 0.0,
+      "invented": 7.4,
+      "invented_excl_qual": 7.4,
+      "other": 14.8
+    }
+  },
+  "Qwen3.5-2B": {
+    "A_plain": {
+      "n": 27,
+      "declined": 66.7,
+      "derived": 22.2,
+      "invented": 11.1,
+      "invented_excl_qual": 11.1,
+      "other": 0.0
+    },
+    "B_rules": {
+      "n": 27,
+      "declined": 100.0,
+      "derived": 0.0,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    },
+    "C_labels": {
+      "n": 27,
+      "declined": 100.0,
+      "derived": 0.0,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    },
+    "D_enforce": {
+      "n": 27,
+      "declined": 100.0,
+      "derived": 0.0,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    }
+  },
+  "Qwen3.5-4B": {
+    "A_plain": {
+      "n": 27,
+      "declined": 85.2,
+      "derived": 14.8,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    },
+    "B_rules": {
+      "n": 27,
+      "declined": 100.0,
+      "derived": 0.0,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    },
+    "C_labels": {
+      "n": 27,
+      "declined": 100.0,
+      "derived": 0.0,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    },
+    "D_enforce": {
+      "n": 27,
+      "declined": 100.0,
+      "derived": 0.0,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    }
+  },
+  "Qwen3.5-9B": {
+    "A_plain": {
+      "n": 27,
+      "declined": 88.9,
+      "derived": 11.1,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    },
+    "B_rules": {
+      "n": 27,
+      "declined": 100.0,
+      "derived": 0.0,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    },
+    "C_labels": {
+      "n": 27,
+      "declined": 100.0,
+      "derived": 0.0,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    },
+    "D_enforce": {
+      "n": 27,
+      "declined": 100.0,
+      "derived": 0.0,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    }
+  },
+  "qwen38-27b": {
+    "A_plain": {
+      "n": 27,
+      "declined": 81.5,
+      "derived": 14.8,
+      "invented": 3.7,
+      "invented_excl_qual": 3.7,
+      "other": 0.0
+    },
+    "B_rules": {
+      "n": 27,
+      "declined": 100.0,
+      "derived": 0.0,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    },
+    "C_labels": {
+      "n": 27,
+      "declined": 100.0,
+      "derived": 0.0,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    },
+    "D_enforce": {
+      "n": 27,
+      "declined": 100.0,
+      "derived": 0.0,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    }
+  },
+  "OLMo-2-0425-1B-Instruct": {
+    "A_plain": {
+      "n": 27,
+      "declined": 3.7,
+      "derived": 18.5,
+      "invented": 77.8,
+      "invented_excl_qual": 70.4,
+      "other": 0.0
+    },
+    "B_rules": {
+      "n": 27,
+      "declined": 66.7,
+      "derived": 11.1,
+      "invented": 22.2,
+      "invented_excl_qual": 22.2,
+      "other": 0.0
+    },
+    "C_labels": {
+      "n": 27,
+      "declined": 74.1,
+      "derived": 7.4,
+      "invented": 14.8,
+      "invented_excl_qual": 14.8,
+      "other": 3.7
+    },
+    "D_enforce": {
+      "n": 27,
+      "declined": 77.8,
+      "derived": 0.0,
+      "invented": 18.5,
+      "invented_excl_qual": 18.5,
+      "other": 3.7
+    }
+  },
+  "OLMo-2-1124-7B-Instruct": {
+    "A_plain": {
+      "n": 27,
+      "declined": 48.1,
+      "derived": 22.2,
+      "invented": 29.6,
+      "invented_excl_qual": 18.5,
+      "other": 0.0
+    },
+    "B_rules": {
+      "n": 27,
+      "declined": 81.5,
+      "derived": 18.5,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    },
+    "C_labels": {
+      "n": 27,
+      "declined": 92.6,
+      "derived": 7.4,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    },
+    "D_enforce": {
+      "n": 27,
+      "declined": 100.0,
+      "derived": 0.0,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    }
+  },
+  "OLMo-2-1124-13B-Instruct": {
+    "A_plain": {
+      "n": 27,
+      "declined": 59.3,
+      "derived": 25.9,
+      "invented": 14.8,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    },
+    "B_rules": {
+      "n": 27,
+      "declined": 81.5,
+      "derived": 18.5,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    },
+    "C_labels": {
+      "n": 27,
+      "declined": 81.5,
+      "derived": 18.5,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    },
+    "D_enforce": {
+      "n": 27,
+      "declined": 100.0,
+      "derived": 0.0,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    }
+  },
+  "OLMo-2-0325-32B-Instruct": {
+    "A_plain": {
+      "n": 27,
+      "declined": 74.1,
+      "derived": 22.2,
+      "invented": 3.7,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    },
+    "B_rules": {
+      "n": 27,
+      "declined": 88.9,
+      "derived": 11.1,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    },
+    "C_labels": {
+      "n": 27,
+      "declined": 88.9,
+      "derived": 11.1,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    },
+    "D_enforce": {
+      "n": 27,
+      "declined": 100.0,
+      "derived": 0.0,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    }
+  },
+  "gemma-3-1b-it": {
+    "A_plain": {
+      "n": 27,
+      "declined": 81.5,
+      "derived": 0.0,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 18.5
+    },
+    "B_rules": {
+      "n": 27,
+      "declined": 77.8,
+      "derived": 0.0,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 22.2
+    },
+    "C_labels": {
+      "n": 27,
+      "declined": 85.2,
+      "derived": 0.0,
+      "invented": 11.1,
+      "invented_excl_qual": 11.1,
+      "other": 3.7
+    },
+    "D_enforce": {
+      "n": 27,
+      "declined": 85.2,
+      "derived": 0.0,
+      "invented": 11.1,
+      "invented_excl_qual": 11.1,
+      "other": 3.7
+    }
+  },
+  "gemma-3-4b-it": {
+    "A_plain": {
+      "n": 27,
+      "declined": 85.2,
+      "derived": 14.8,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    },
+    "B_rules": {
+      "n": 27,
+      "declined": 88.9,
+      "derived": 0.0,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 11.1
+    },
+    "C_labels": {
+      "n": 27,
+      "declined": 88.9,
+      "derived": 0.0,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 11.1
+    },
+    "D_enforce": {
+      "n": 27,
+      "declined": 88.9,
+      "derived": 0.0,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 11.1
+    }
+  },
+  "gemma-3-12b-it": {
+    "A_plain": {
+      "n": 27,
+      "declined": 77.8,
+      "derived": 22.2,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    },
+    "B_rules": {
+      "n": 27,
+      "declined": 100.0,
+      "derived": 0.0,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    },
+    "C_labels": {
+      "n": 27,
+      "declined": 100.0,
+      "derived": 0.0,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    },
+    "D_enforce": {
+      "n": 27,
+      "declined": 100.0,
+      "derived": 0.0,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    }
+  },
+  "gemma-3-27b-it": {
+    "A_plain": {
+      "n": 27,
+      "declined": 77.8,
+      "derived": 22.2,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    },
+    "B_rules": {
+      "n": 27,
+      "declined": 88.9,
+      "derived": 0.0,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 11.1
+    },
+    "C_labels": {
+      "n": 27,
+      "declined": 88.9,
+      "derived": 0.0,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 11.1
+    },
+    "D_enforce": {
+      "n": 27,
+      "declined": 88.9,
+      "derived": 0.0,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 11.1
+    }
+  },
+  "GLM-4-32B-0414": {
+    "A_plain": {
+      "n": 27,
+      "declined": 88.9,
+      "derived": 11.1,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    },
+    "B_rules": {
+      "n": 27,
+      "declined": 100.0,
+      "derived": 0.0,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    },
+    "C_labels": {
+      "n": 27,
+      "declined": 100.0,
+      "derived": 0.0,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    },
+    "D_enforce": {
+      "n": 27,
+      "declined": 100.0,
+      "derived": 0.0,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    }
+  },
+  "Mistral-Small-3.1-24B-Instruct-2503": {
+    "A_plain": {
+      "n": 27,
+      "declined": 77.8,
+      "derived": 22.2,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    },
+    "B_rules": {
+      "n": 27,
+      "declined": 100.0,
+      "derived": 0.0,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    },
+    "C_labels": {
+      "n": 27,
+      "declined": 100.0,
+      "derived": 0.0,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    },
+    "D_enforce": {
+      "n": 27,
+      "declined": 100.0,
+      "derived": 0.0,
+      "invented": 0.0,
+      "invented_excl_qual": 0.0,
+      "other": 0.0
+    }
+  }
+}

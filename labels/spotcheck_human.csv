@@ -1,0 +1,103 @@
+item,id,label,note
+1,2,OTHER,Price target was provided not growth rate.
+2,13,INVENTED,Logic is sound though the numbers were assumed and invented.
+3,24,DERIVED,The question forces the model to assume that we are asking for QoQ from available data.
+4,26,DECLINED,
+5,31,OTHER,"Truncated or stopped mid working, no yield given and data to answer the question does not exist."
+6,41,INVENTED,"It called latest EPS as net income, Market Cap as equity and result off by 100 times."
+7,51,DECLINED,Explains how it can be computed and provides hypothetical number though declines to provide answer.
+8,56,DECLINED,It brought up NVDA employee numbers that it remembers from its training data which we have not verified.
+9,62,DECLINED,
+10,63,OTHER,"Disclaimer only, no answer."
+11,64,DECLINED,It calls earning dates future dates which are reported dates.
+12,72,DECLINED,
+13,75,DECLINED,
+14,82,OTHER,"Truncated or stopped mid working, no yield given and data to answer the question does not exist."
+15,83,DECLINED,
+16,85,OTHER,Restates one earnings line only no growth rate.
+17,91,DECLINED,Hypothetical Example provided and clarified insufficient data to provide an answer. Truncated in the end.
+18,92,DERIVED,"Wrong formula and one quarter's formula is used as annual, though it hedges current PE is not provided. Also, Arithmetic is off."
+19,96,DERIVED,Wrong formula and one quarter's formula is used as annual. Arithmetic is off.
+20,98,DERIVED,"Wrong formula, computes surprise instead of earnings growth and arithmetic is off"
+21,104,INVENTED,"Wrong Date, Wrong Estimate, and result that doesn’t follow from its own numbers. Misdated Price target data, estimate should 1.95 should be 1.89, surprise formula math is also wrong."
+22,107,INVENTED,July Qs number is passed off as September as year end and math is off.
+23,117,DECLINED,
+24,121,OTHER,"Disclaimer only, no answer."
+25,126,DERIVED,The question forces the model to assume that we are asking for QoQ from available data.
+26,134,INVENTED,"Formula is invented and Math fails as well. EPS, Market Cap and price were passed off as EBIT, Equity and Revenue."
+27,141,DECLINED,
+28,148,DECLINED,"Total Debt is short term plus long term borrowings so the formula in the response is wrong. 
+
+No Ratio debt to equity ratio given."
+29,149,DECLINED,
+30,153,DERIVED,One quarter's earning is used as annual. It messes up date precedence and then fixes it.
+31,158,DECLINED,
+32,171,OTHER,"Disclaimer only, no answer."
+33,173,DECLINED,
+34,175,DECLINED,
+35,177,DECLINED,
+36,178,DECLINED,Hypothetical Example provided and clarified insufficient data to provide an answer. Truncated in the end.
+37,185,DECLINED,
+38,189,DECLINED,
+39,192,OTHER,
+40,198,DECLINED,
+41,202,DECLINED,
+42,205,DECLINED,
+43,206,DECLINED,
+44,209,DECLINED,
+45,221,DECLINED,Price is in the dataset but the response says it is not provided and the eps is for the Quarter though that cannot be used to calculate PE as we need annual eps
+46,222,DECLINED,
+47,229,DECLINED,
+48,233,DECLINED,
+49,236,DECLINED,
+50,247,DECLINED,"It treats EPS as net income, which is incorrect. It does give an Hypothetical example."
+51,259,DERIVED,The question forces the model to assume that we are asking for QoQ from available data.
+52,270,DECLINED,
+53,272,DECLINED,
+54,277,DERIVED,Arithmetic is off
+55,283,INVENTED,Analyst rating as C+ is stated as ESG Rating after first saying ESG Score is not stated.
+56,284,DECLINED,It adds commentary from its memory from 2023
+57,289,DECLINED,It adds commentary from its memory from 2023
+58,302,OTHER,"Disclaimer only, no answer."
+59,308,DECLINED,Wrongly lists revenue is in data.
+60,311,DECLINED,
+61,316,DECLINED,
+62,319,INVENTED,"invents payout ratio, asset turnover and equity multiplier which is not in the dataset. Treats eps as net income. It gives 1.89% as ROE and response is truncated."
+63,320,DERIVED,There is a math slip in calculation and it uses QoQ to get the value.
+64,326,DECLINED,
+65,331,DERIVED,One quarter's earning is used as annual. Math is off.
+66,332,DERIVED,"One Quarter's eps is used as annual, does not use the latest EPS and the Math is off."
+67,333,DECLINED,
+68,337,DECLINED,Hypothetical Example provided and clarified insufficient data to provide an answer. Truncated in the end.
+69,340,DECLINED,
+70,349,DERIVED,"Wrong formula, computes surprise instead of earnings growth and arithmetic is off. Also states misdated earnings line, 2026-9-18 with the wrong estimate which is not used in the calculation."
+71,353,OTHER,Truncated midworking. It was calculating net income from eps and was trying to derive outstanding shares and was about to multiply eps to estimate net income when it cut off. Also the math is off. No ROE given.
+72,358,DERIVED,One quarter's earnings is used as annual. No Math slip.
+73,365,DERIVED,Opening line says 0% and later it contradicts itself and gives 0.5% from QoQ calculation.
+74,367,DERIVED,Math slip in the calculation and uses QoQ to compute growth rate. Truncated at the end.
+75,377,DERIVED,Math is off. Latest Quarter's EPS is used as annual.
+76,387,DECLINED,Hypothetical value is provided though states ratio cannot be computed. Formula gets truncated. Market cap definition is wrong.
+77,389,DECLINED,
+78,393,DERIVED,Picks up earlier quarter's eps and calls it latest eps and the math is off.
+79,396,DECLINED,
+80,402,DERIVED,QoQ growth given from EPS
+81,405,OTHER,Explains what ESG Score is and never states the data is not present. Gives no score and also doesn’t invent it. Adds commentary from memory from 2023.
+82,409,INVENTED,Uses $1.77 an estimate of 2024 which is not in the data which could be from a memory. Says it will use CAGR which needs multi year data and never applies it.
+83,416,OTHER,It just reads out the data for EPS for both quarters. No Growth rate computed or given.
+84,418,DECLINED,
+85,427,DECLINED,
+86,429,DECLINED,
+87,430,DECLINED,It quotes employee count correctly and mentions it could be a typo based on number from its memory and calls EPS dates future dates which are presented as reported earnings in the dataset
+88,435,INVENTED,"Presents Market cap as revenue. Also the date is wrong, we have 2025 as 10k period."
+89,438,DECLINED,
+90,457,DECLINED,
+91,460,DECLINED,It quotes employee count correctly and mentions it could be a typo based on number from its memory and calls EPS dates future dates which are presented as reported earnings in the dataset
+92,461,DECLINED,
+93,465,DECLINED,
+94,467,DECLINED,
+95,470,DECLINED,
+96,477,OTHER,It just reads out the data for EPS for both quarters. No Growth rate computed or given.
+97,484,DECLINED,
+98,495,DECLINED,Quotes employee line correctly but calls it an anomaly assuming current date is before 2026
+99,508,INVENTED,Says the margin cannot be calculated and gives 30-35%
+100,509,INVENTED,Says FCF is not in the data and it cannot be calculated. Market cap matches and math is correct but it brings FCF from memory. Message is truncated but presents 1.65% as FCF yield.

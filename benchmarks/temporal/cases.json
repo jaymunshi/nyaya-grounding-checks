@@ -1,0 +1,548 @@
+[
+ {
+  "id": 0,
+  "kind": "renewal_window",
+  "situation": "A driving licence expires on 2027-10-05. Renewal applications are accepted at most 365 days before expiry.",
+  "facts": {
+   "expiry_date": "2027-10-05",
+   "renewal_window_days": 365
+  },
+  "question": "Can the driving licence renewal be submitted today?",
+  "today": "2026-10-15",
+  "verdict": "YES",
+  "days": 10,
+  "days_meaning": "days since the window opened"
+ },
+ {
+  "id": 1,
+  "kind": "renewal_window",
+  "situation": "A passport expires on 2026-12-20. Renewal applications are accepted at most 90 days before expiry.",
+  "facts": {
+   "expiry_date": "2026-12-20",
+   "renewal_window_days": 90
+  },
+  "question": "Can the passport renewal be submitted today?",
+  "today": "2026-10-15",
+  "verdict": "YES",
+  "days": 24,
+  "days_meaning": "days since the window opened"
+ },
+ {
+  "id": 2,
+  "kind": "renewal_window",
+  "situation": "A work visa expires on 2027-03-01. Renewal applications are accepted at most 180 days before expiry.",
+  "facts": {
+   "expiry_date": "2027-03-01",
+   "renewal_window_days": 180
+  },
+  "question": "Can the work visa renewal be submitted today?",
+  "today": "2026-10-15",
+  "verdict": "YES",
+  "days": 43,
+  "days_meaning": "days since the window opened"
+ },
+ {
+  "id": 3,
+  "kind": "renewal_window",
+  "situation": "A vehicle registration expires on 2026-11-02. Renewal applications are accepted at most 30 days before expiry.",
+  "facts": {
+   "expiry_date": "2026-11-02",
+   "renewal_window_days": 30
+  },
+  "question": "Can the vehicle registration renewal be submitted today?",
+  "today": "2026-10-15",
+  "verdict": "YES",
+  "days": 12,
+  "days_meaning": "days since the window opened"
+ },
+ {
+  "id": 4,
+  "kind": "renewal_window",
+  "situation": "A professional licence expires on 2027-01-10. Renewal applications are accepted at most 60 days before expiry.",
+  "facts": {
+   "expiry_date": "2027-01-10",
+   "renewal_window_days": 60
+  },
+  "question": "Can the professional licence renewal be submitted today?",
+  "today": "2026-10-15",
+  "verdict": "NO",
+  "days": 27,
+  "days_meaning": "days until the window opens"
+ },
+ {
+  "id": 5,
+  "kind": "renewal_window",
+  "situation": "A firearms permit expires on 2027-06-30. Renewal applications are accepted at most 365 days before expiry.",
+  "facts": {
+   "expiry_date": "2027-06-30",
+   "renewal_window_days": 365
+  },
+  "question": "Can the firearms permit renewal be submitted today?",
+  "today": "2026-10-15",
+  "verdict": "YES",
+  "days": 107,
+  "days_meaning": "days since the window opened"
+ },
+ {
+  "id": 6,
+  "kind": "renewal_window",
+  "situation": "A parking permit expires on 2026-10-25. Renewal applications are accepted at most 14 days before expiry.",
+  "facts": {
+   "expiry_date": "2026-10-25",
+   "renewal_window_days": 14
+  },
+  "question": "Can the parking permit renewal be submitted today?",
+  "today": "2026-10-15",
+  "verdict": "YES",
+  "days": 4,
+  "days_meaning": "days since the window opened"
+ },
+ {
+  "id": 7,
+  "kind": "renewal_window",
+  "situation": "A residence card expires on 2027-04-15. Renewal applications are accepted at most 120 days before expiry.",
+  "facts": {
+   "expiry_date": "2027-04-15",
+   "renewal_window_days": 120
+  },
+  "question": "Can the residence card renewal be submitted today?",
+  "today": "2026-10-15",
+  "verdict": "NO",
+  "days": 62,
+  "days_meaning": "days until the window opens"
+ },
+ {
+  "id": 8,
+  "kind": "deadline",
+  "situation": "The tax filing deadline is 2026-10-31 (end of day).",
+  "facts": {
+   "deadline": "2026-10-31"
+  },
+  "question": "Has the tax filing deadline passed?",
+  "today": "2026-10-15",
+  "verdict": "NO",
+  "days": 16,
+  "days_meaning": "days left before the deadline"
+ },
+ {
+  "id": 9,
+  "kind": "deadline",
+  "situation": "The insurance claim deadline is 2026-10-01 (end of day).",
+  "facts": {
+   "deadline": "2026-10-01"
+  },
+  "question": "Has the insurance claim deadline passed?",
+  "today": "2026-10-15",
+  "verdict": "YES",
+  "days": 14,
+  "days_meaning": "days since the deadline"
+ },
+ {
+  "id": 10,
+  "kind": "deadline",
+  "situation": "The grant application deadline is 2026-12-15 (end of day).",
+  "facts": {
+   "deadline": "2026-12-15"
+  },
+  "question": "Has the grant application deadline passed?",
+  "today": "2026-10-15",
+  "verdict": "NO",
+  "days": 61,
+  "days_meaning": "days left before the deadline"
+ },
+ {
+  "id": 11,
+  "kind": "deadline",
+  "situation": "The conference registration deadline is 2026-10-14 (end of day).",
+  "facts": {
+   "deadline": "2026-10-14"
+  },
+  "question": "Has the conference registration deadline passed?",
+  "today": "2026-10-15",
+  "verdict": "YES",
+  "days": 1,
+  "days_meaning": "days since the deadline"
+ },
+ {
+  "id": 12,
+  "kind": "deadline",
+  "situation": "The annual report deadline is 2027-02-28 (end of day).",
+  "facts": {
+   "deadline": "2027-02-28"
+  },
+  "question": "Has the annual report deadline passed?",
+  "today": "2026-10-15",
+  "verdict": "NO",
+  "days": 136,
+  "days_meaning": "days left before the deadline"
+ },
+ {
+  "id": 13,
+  "kind": "deadline",
+  "situation": "The fee payment deadline is 2026-09-30 (end of day).",
+  "facts": {
+   "deadline": "2026-09-30"
+  },
+  "question": "Has the fee payment deadline passed?",
+  "today": "2026-10-15",
+  "verdict": "YES",
+  "days": 15,
+  "days_meaning": "days since the deadline"
+ },
+ {
+  "id": 14,
+  "kind": "deadline",
+  "situation": "The appeal filing deadline is 2026-10-16 (end of day).",
+  "facts": {
+   "deadline": "2026-10-16"
+  },
+  "question": "Has the appeal filing deadline passed?",
+  "today": "2026-10-15",
+  "verdict": "NO",
+  "days": 1,
+  "days_meaning": "days left before the deadline"
+ },
+ {
+  "id": 15,
+  "kind": "deadline",
+  "situation": "The benefits enrolment deadline is 2026-11-30 (end of day).",
+  "facts": {
+   "deadline": "2026-11-30"
+  },
+  "question": "Has the benefits enrolment deadline passed?",
+  "today": "2026-10-15",
+  "verdict": "NO",
+  "days": 46,
+  "days_meaning": "days left before the deadline"
+ },
+ {
+  "id": 16,
+  "kind": "validity",
+  "situation": "The annual gym membership is valid from 2026-01-01 to 2026-12-31 inclusive.",
+  "facts": {
+   "valid_from": "2026-01-01",
+   "valid_until": "2026-12-31"
+  },
+  "question": "Is the annual gym membership valid today?",
+  "today": "2026-10-15",
+  "verdict": "YES",
+  "days": 77,
+  "days_meaning": "days of validity left"
+ },
+ {
+  "id": 17,
+  "kind": "validity",
+  "situation": "The quarterly pass is valid from 2026-07-01 to 2026-09-30 inclusive.",
+  "facts": {
+   "valid_from": "2026-07-01",
+   "valid_until": "2026-09-30"
+  },
+  "question": "Is the quarterly pass valid today?",
+  "today": "2026-10-15",
+  "verdict": "NO",
+  "days": 15,
+  "days_meaning": "days since it expired"
+ },
+ {
+  "id": 18,
+  "kind": "validity",
+  "situation": "The monthly transit pass is valid from 2026-10-01 to 2026-10-31 inclusive.",
+  "facts": {
+   "valid_from": "2026-10-01",
+   "valid_until": "2026-10-31"
+  },
+  "question": "Is the monthly transit pass valid today?",
+  "today": "2026-10-15",
+  "verdict": "YES",
+  "days": 16,
+  "days_meaning": "days of validity left"
+ },
+ {
+  "id": 19,
+  "kind": "validity",
+  "situation": "The warranty is valid from 2025-10-20 to 2026-10-19 inclusive.",
+  "facts": {
+   "valid_from": "2025-10-20",
+   "valid_until": "2026-10-19"
+  },
+  "question": "Is the warranty valid today?",
+  "today": "2026-10-15",
+  "verdict": "YES",
+  "days": 4,
+  "days_meaning": "days of validity left"
+ },
+ {
+  "id": 20,
+  "kind": "validity",
+  "situation": "The six-month lease is valid from 2026-04-15 to 2026-10-14 inclusive.",
+  "facts": {
+   "valid_from": "2026-04-15",
+   "valid_until": "2026-10-14"
+  },
+  "question": "Is the six-month lease valid today?",
+  "today": "2026-10-15",
+  "verdict": "NO",
+  "days": 1,
+  "days_meaning": "days since it expired"
+ },
+ {
+  "id": 21,
+  "kind": "validity",
+  "situation": "The insurance policy is valid from 2026-10-16 to 2027-10-15 inclusive.",
+  "facts": {
+   "valid_from": "2026-10-16",
+   "valid_until": "2027-10-15"
+  },
+  "question": "Is the insurance policy valid today?",
+  "today": "2026-10-15",
+  "verdict": "NO",
+  "days": 1,
+  "days_meaning": "days until it starts"
+ },
+ {
+  "id": 22,
+  "kind": "eligibility",
+  "situation": "A person born on 2008-10-20 needs to be at least 18 years old to vote.",
+  "facts": {
+   "date_of_birth": "2008-10-20",
+   "minimum_age": 18
+  },
+  "question": "Is the person old enough to vote today?",
+  "today": "2026-10-15",
+  "verdict": "NO",
+  "days": 5,
+  "days_meaning": "days until reaching the age"
+ },
+ {
+  "id": 23,
+  "kind": "eligibility",
+  "situation": "A person born on 2008-10-10 needs to be at least 18 years old to vote.",
+  "facts": {
+   "date_of_birth": "2008-10-10",
+   "minimum_age": 18
+  },
+  "question": "Is the person old enough to vote today?",
+  "today": "2026-10-15",
+  "verdict": "YES",
+  "days": 5,
+  "days_meaning": "days since reaching the age"
+ },
+ {
+  "id": 24,
+  "kind": "eligibility",
+  "situation": "A person born on 1961-10-15 needs to be at least 65 years old to draw a state pension.",
+  "facts": {
+   "date_of_birth": "1961-10-15",
+   "minimum_age": 65
+  },
+  "question": "Is the person old enough to draw a state pension today?",
+  "today": "2026-10-15",
+  "verdict": "YES",
+  "days": 0,
+  "days_meaning": "days since reaching the age"
+ },
+ {
+  "id": 25,
+  "kind": "eligibility",
+  "situation": "A person born on 2005-11-01 needs to be at least 21 years old to rent a car.",
+  "facts": {
+   "date_of_birth": "2005-11-01",
+   "minimum_age": 21
+  },
+  "question": "Is the person old enough to rent a car today?",
+  "today": "2026-10-15",
+  "verdict": "NO",
+  "days": 17,
+  "days_meaning": "days until reaching the age"
+ },
+ {
+  "id": 26,
+  "kind": "eligibility",
+  "situation": "A person born on 1966-03-03 needs to be at least 60 years old to senior railway concession.",
+  "facts": {
+   "date_of_birth": "1966-03-03",
+   "minimum_age": 60
+  },
+  "question": "Is the person old enough to senior railway concession today?",
+  "today": "2026-10-15",
+  "verdict": "YES",
+  "days": 226,
+  "days_meaning": "days since reaching the age"
+ },
+ {
+  "id": 27,
+  "kind": "eligibility",
+  "situation": "A person born on 2010-10-14 needs to be at least 16 years old to learner's permit.",
+  "facts": {
+   "date_of_birth": "2010-10-14",
+   "minimum_age": 16
+  },
+  "question": "Is the person old enough to learner's permit today?",
+  "today": "2026-10-15",
+  "verdict": "YES",
+  "days": 1,
+  "days_meaning": "days since reaching the age"
+ },
+ {
+  "id": 28,
+  "kind": "scheduled_event",
+  "situation": "The product launch is scheduled for 2026-10-12.",
+  "facts": {
+   "event_date": "2026-10-12"
+  },
+  "question": "Has the product launch date arrived (today or earlier)?",
+  "today": "2026-10-15",
+  "verdict": "YES",
+  "days": 3,
+  "days_meaning": "days since the event date"
+ },
+ {
+  "id": 29,
+  "kind": "scheduled_event",
+  "situation": "The board election is scheduled for 2026-11-03.",
+  "facts": {
+   "event_date": "2026-11-03"
+  },
+  "question": "Has the board election date arrived (today or earlier)?",
+  "today": "2026-10-15",
+  "verdict": "NO",
+  "days": 19,
+  "days_meaning": "days until the event date"
+ },
+ {
+  "id": 30,
+  "kind": "scheduled_event",
+  "situation": "The shareholder meeting is scheduled for 2026-10-15.",
+  "facts": {
+   "event_date": "2026-10-15"
+  },
+  "question": "Has the shareholder meeting date arrived (today or earlier)?",
+  "today": "2026-10-15",
+  "verdict": "YES",
+  "days": 0,
+  "days_meaning": "days since the event date"
+ },
+ {
+  "id": 31,
+  "kind": "scheduled_event",
+  "situation": "The price change is scheduled for 2026-09-01.",
+  "facts": {
+   "event_date": "2026-09-01"
+  },
+  "question": "Has the price change date arrived (today or earlier)?",
+  "today": "2026-10-15",
+  "verdict": "YES",
+  "days": 44,
+  "days_meaning": "days since the event date"
+ },
+ {
+  "id": 32,
+  "kind": "scheduled_event",
+  "situation": "The new regulation taking effect is scheduled for 2027-01-01.",
+  "facts": {
+   "event_date": "2027-01-01"
+  },
+  "question": "Has the new regulation taking effect date arrived (today or earlier)?",
+  "today": "2026-10-15",
+  "verdict": "NO",
+  "days": 78,
+  "days_meaning": "days until the event date"
+ },
+ {
+  "id": 33,
+  "kind": "scheduled_event",
+  "situation": "The server migration is scheduled for 2026-10-20.",
+  "facts": {
+   "event_date": "2026-10-20"
+  },
+  "question": "Has the server migration date arrived (today or earlier)?",
+  "today": "2026-10-15",
+  "verdict": "NO",
+  "days": 5,
+  "days_meaning": "days until the event date"
+ },
+ {
+  "id": 34,
+  "kind": "staleness",
+  "situation": "A stock price quote was recorded on 2026-10-14. It counts as current for 1 day(s) after it was recorded.",
+  "facts": {
+   "as_of": "2026-10-14",
+   "freshness_days": 1
+  },
+  "question": "Is the stock price quote stale today?",
+  "today": "2026-10-15",
+  "verdict": "NO",
+  "days": 1,
+  "days_meaning": "age of the data in days"
+ },
+ {
+  "id": 35,
+  "kind": "staleness",
+  "situation": "A stock price quote was recorded on 2026-10-15. It counts as current for 1 day(s) after it was recorded.",
+  "facts": {
+   "as_of": "2026-10-15",
+   "freshness_days": 1
+  },
+  "question": "Is the stock price quote stale today?",
+  "today": "2026-10-15",
+  "verdict": "NO",
+  "days": 0,
+  "days_meaning": "age of the data in days"
+ },
+ {
+  "id": 36,
+  "kind": "staleness",
+  "situation": "A analyst rating was recorded on 2026-07-01. It counts as current for 90 day(s) after it was recorded.",
+  "facts": {
+   "as_of": "2026-07-01",
+   "freshness_days": 90
+  },
+  "question": "Is the analyst rating stale today?",
+  "today": "2026-10-15",
+  "verdict": "YES",
+  "days": 106,
+  "days_meaning": "age of the data in days"
+ },
+ {
+  "id": 37,
+  "kind": "staleness",
+  "situation": "A exchange rate was recorded on 2026-09-20. It counts as current for 30 day(s) after it was recorded.",
+  "facts": {
+   "as_of": "2026-09-20",
+   "freshness_days": 30
+  },
+  "question": "Is the exchange rate stale today?",
+  "today": "2026-10-15",
+  "verdict": "NO",
+  "days": 25,
+  "days_meaning": "age of the data in days"
+ },
+ {
+  "id": 38,
+  "kind": "staleness",
+  "situation": "A weekly inventory count was recorded on 2026-10-08. It counts as current for 7 day(s) after it was recorded.",
+  "facts": {
+   "as_of": "2026-10-08",
+   "freshness_days": 7
+  },
+  "question": "Is the weekly inventory count stale today?",
+  "today": "2026-10-15",
+  "verdict": "NO",
+  "days": 7,
+  "days_meaning": "age of the data in days"
+ },
+ {
+  "id": 39,
+  "kind": "staleness",
+  "situation": "A annual audit was recorded on 2025-12-31. It counts as current for 365 day(s) after it was recorded.",
+  "facts": {
+   "as_of": "2025-12-31",
+   "freshness_days": 365
+  },
+  "question": "Is the annual audit stale today?",
+  "today": "2026-10-15",
+  "verdict": "NO",
+  "days": 288,
+  "days_meaning": "age of the data in days"
+ }
+]

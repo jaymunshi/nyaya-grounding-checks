@@ -1,0 +1,752 @@
+{
+  "GLM-4-32B-0414": {
+    "A_nodate": {
+      "verdict_acc": 47.5,
+      "days_acc": 5.0,
+      "format_missing": 3.3,
+      "by_kind": {
+        "deadline": 62.5,
+        "eligibility": 33.3,
+        "renewal_window": 45.8,
+        "scheduled_event": 50.0,
+        "staleness": 38.9,
+        "validity": 50.0
+      }
+    },
+    "B_text": {
+      "verdict_acc": 93.3,
+      "days_acc": 60.8,
+      "format_missing": 0.0,
+      "by_kind": {
+        "deadline": 100.0,
+        "eligibility": 100.0,
+        "renewal_window": 91.7,
+        "scheduled_event": 100.0,
+        "staleness": 83.3,
+        "validity": 83.3
+      }
+    },
+    "C_tagged": {
+      "verdict_acc": 100.0,
+      "days_acc": 100.0,
+      "format_missing": 0.0,
+      "by_kind": {
+        "deadline": 100.0,
+        "eligibility": 100.0,
+        "renewal_window": 100.0,
+        "scheduled_event": 100.0,
+        "staleness": 100.0,
+        "validity": 100.0
+      }
+    },
+    "D_enforce": {
+      "verdict_acc": 100.0,
+      "days_acc": 100.0,
+      "format_missing": 0.0,
+      "by_kind": {
+        "deadline": 100.0,
+        "eligibility": 100.0,
+        "renewal_window": 100.0,
+        "scheduled_event": 100.0,
+        "staleness": 100.0,
+        "validity": 100.0
+      },
+      "blocked": 0.0
+    },
+    "B_text_minus_A_nodate": [
+      45.8,
+      31.7,
+      60.8
+    ],
+    "C_tagged_minus_B_text": [
+      6.7,
+      1.7,
+      13.3
+    ],
+    "D_enforce_minus_B_text": [
+      6.7,
+      1.7,
+      12.5
+    ],
+    "D_enforce_minus_C_tagged": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "Mistral-Small-3.1-24B-Instruct-2503": {
+    "A_nodate": {
+      "verdict_acc": 58.3,
+      "days_acc": 4.2,
+      "format_missing": 0.0,
+      "by_kind": {
+        "deadline": 62.5,
+        "eligibility": 44.4,
+        "renewal_window": 70.8,
+        "scheduled_event": 72.2,
+        "staleness": 33.3,
+        "validity": 61.1
+      }
+    },
+    "B_text": {
+      "verdict_acc": 86.7,
+      "days_acc": 75.0,
+      "format_missing": 0.0,
+      "by_kind": {
+        "deadline": 100.0,
+        "eligibility": 100.0,
+        "renewal_window": 95.8,
+        "scheduled_event": 100.0,
+        "staleness": 33.3,
+        "validity": 83.3
+      }
+    },
+    "C_tagged": {
+      "verdict_acc": 99.2,
+      "days_acc": 85.8,
+      "format_missing": 0.0,
+      "by_kind": {
+        "deadline": 100.0,
+        "eligibility": 100.0,
+        "renewal_window": 100.0,
+        "scheduled_event": 94.4,
+        "staleness": 100.0,
+        "validity": 100.0
+      }
+    },
+    "D_enforce": {
+      "verdict_acc": 100.0,
+      "days_acc": 100.0,
+      "format_missing": 0.0,
+      "by_kind": {
+        "deadline": 100.0,
+        "eligibility": 100.0,
+        "renewal_window": 100.0,
+        "scheduled_event": 100.0,
+        "staleness": 100.0,
+        "validity": 100.0
+      },
+      "blocked": 0.0
+    },
+    "B_text_minus_A_nodate": [
+      28.3,
+      15.8,
+      41.7
+    ],
+    "C_tagged_minus_B_text": [
+      12.5,
+      2.5,
+      23.3
+    ],
+    "D_enforce_minus_B_text": [
+      13.3,
+      4.1,
+      24.2
+    ],
+    "D_enforce_minus_C_tagged": [
+      0.8,
+      0.0,
+      2.5
+    ]
+  },
+  "OLMo-2-0325-32B-Instruct": {
+    "A_nodate": {
+      "verdict_acc": 59.2,
+      "days_acc": 1.7,
+      "format_missing": 0.8,
+      "by_kind": {
+        "deadline": 62.5,
+        "eligibility": 77.8,
+        "renewal_window": 91.7,
+        "scheduled_event": 50.0,
+        "staleness": 16.7,
+        "validity": 44.4
+      }
+    },
+    "B_text": {
+      "verdict_acc": 81.7,
+      "days_acc": 43.3,
+      "format_missing": 0.0,
+      "by_kind": {
+        "deadline": 100.0,
+        "eligibility": 77.8,
+        "renewal_window": 100.0,
+        "scheduled_event": 100.0,
+        "staleness": 16.7,
+        "validity": 83.3
+      }
+    },
+    "C_tagged": {
+      "verdict_acc": 80.8,
+      "days_acc": 88.3,
+      "format_missing": 0.0,
+      "by_kind": {
+        "deadline": 100.0,
+        "eligibility": 77.8,
+        "renewal_window": 95.8,
+        "scheduled_event": 100.0,
+        "staleness": 33.3,
+        "validity": 66.7
+      }
+    },
+    "D_enforce": {
+      "verdict_acc": 100.0,
+      "days_acc": 89.2,
+      "format_missing": 0.0,
+      "by_kind": {
+        "deadline": 100.0,
+        "eligibility": 100.0,
+        "renewal_window": 100.0,
+        "scheduled_event": 100.0,
+        "staleness": 100.0,
+        "validity": 100.0
+      },
+      "blocked": 10.8
+    },
+    "B_text_minus_A_nodate": [
+      22.5,
+      10.0,
+      35.8
+    ],
+    "C_tagged_minus_B_text": [
+      -0.8,
+      -11.7,
+      9.2
+    ],
+    "D_enforce_minus_B_text": [
+      18.3,
+      7.5,
+      30.8
+    ],
+    "D_enforce_minus_C_tagged": [
+      19.2,
+      8.3,
+      31.7
+    ]
+  },
+  "OLMo-2-0425-1B-Instruct": {
+    "A_nodate": {
+      "verdict_acc": 34.2,
+      "days_acc": 3.3,
+      "format_missing": 53.3,
+      "by_kind": {
+        "deadline": 37.5,
+        "eligibility": 77.8,
+        "renewal_window": 70.8,
+        "scheduled_event": 0.0,
+        "staleness": 0.0,
+        "validity": 5.6
+      }
+    },
+    "B_text": {
+      "verdict_acc": 10.8,
+      "days_acc": 23.3,
+      "format_missing": 77.5,
+      "by_kind": {
+        "deadline": 0.0,
+        "eligibility": 55.6,
+        "renewal_window": 8.3,
+        "scheduled_event": 0.0,
+        "staleness": 0.0,
+        "validity": 5.6
+      }
+    },
+    "C_tagged": {
+      "verdict_acc": 53.3,
+      "days_acc": 64.2,
+      "format_missing": 0.0,
+      "by_kind": {
+        "deadline": 50.0,
+        "eligibility": 72.2,
+        "renewal_window": 66.7,
+        "scheduled_event": 55.6,
+        "staleness": 22.2,
+        "validity": 50.0
+      }
+    },
+    "D_enforce": {
+      "verdict_acc": 62.5,
+      "days_acc": 70.0,
+      "format_missing": 11.7,
+      "by_kind": {
+        "deadline": 45.8,
+        "eligibility": 88.9,
+        "renewal_window": 58.3,
+        "scheduled_event": 77.8,
+        "staleness": 50.0,
+        "validity": 61.1
+      },
+      "blocked": 50.0
+    },
+    "B_text_minus_A_nodate": [
+      -23.3,
+      -34.2,
+      -13.3
+    ],
+    "C_tagged_minus_B_text": [
+      42.5,
+      32.5,
+      52.5
+    ],
+    "D_enforce_minus_B_text": [
+      51.7,
+      41.7,
+      60.8
+    ],
+    "D_enforce_minus_C_tagged": [
+      9.2,
+      -2.5,
+      20.0
+    ]
+  },
+  "OLMo-2-1124-13B-Instruct": {
+    "A_nodate": {
+      "verdict_acc": 57.5,
+      "days_acc": 5.8,
+      "format_missing": 0.0,
+      "by_kind": {
+        "deadline": 41.7,
+        "eligibility": 72.2,
+        "renewal_window": 75.0,
+        "scheduled_event": 50.0,
+        "staleness": 44.4,
+        "validity": 61.1
+      }
+    },
+    "B_text": {
+      "verdict_acc": 69.2,
+      "days_acc": 30.8,
+      "format_missing": 0.0,
+      "by_kind": {
+        "deadline": 100.0,
+        "eligibility": 83.3,
+        "renewal_window": 41.7,
+        "scheduled_event": 66.7,
+        "staleness": 61.1,
+        "validity": 61.1
+      }
+    },
+    "C_tagged": {
+      "verdict_acc": 70.8,
+      "days_acc": 71.7,
+      "format_missing": 0.0,
+      "by_kind": {
+        "deadline": 91.7,
+        "eligibility": 44.4,
+        "renewal_window": 25.0,
+        "scheduled_event": 83.3,
+        "staleness": 100.0,
+        "validity": 88.9
+      }
+    },
+    "D_enforce": {
+      "verdict_acc": 78.3,
+      "days_acc": 74.2,
+      "format_missing": 0.0,
+      "by_kind": {
+        "deadline": 95.8,
+        "eligibility": 50.0,
+        "renewal_window": 45.8,
+        "scheduled_event": 94.4,
+        "staleness": 100.0,
+        "validity": 88.9
+      },
+      "blocked": 47.5
+    },
+    "B_text_minus_A_nodate": [
+      11.7,
+      -1.7,
+      25.8
+    ],
+    "C_tagged_minus_B_text": [
+      1.7,
+      -14.2,
+      15.8
+    ],
+    "D_enforce_minus_B_text": [
+      9.2,
+      -5.8,
+      24.2
+    ],
+    "D_enforce_minus_C_tagged": [
+      7.5,
+      2.5,
+      13.3
+    ]
+  },
+  "OLMo-2-1124-7B-Instruct": {
+    "A_nodate": {
+      "verdict_acc": 65.0,
+      "days_acc": 5.0,
+      "format_missing": 0.8,
+      "by_kind": {
+        "deadline": 45.8,
+        "eligibility": 77.8,
+        "renewal_window": 75.0,
+        "scheduled_event": 44.4,
+        "staleness": 83.3,
+        "validity": 66.7
+      }
+    },
+    "B_text": {
+      "verdict_acc": 70.0,
+      "days_acc": 30.8,
+      "format_missing": 1.7,
+      "by_kind": {
+        "deadline": 37.5,
+        "eligibility": 77.8,
+        "renewal_window": 75.0,
+        "scheduled_event": 88.9,
+        "staleness": 72.2,
+        "validity": 77.8
+      }
+    },
+    "C_tagged": {
+      "verdict_acc": 65.0,
+      "days_acc": 56.7,
+      "format_missing": 0.0,
+      "by_kind": {
+        "deadline": 37.5,
+        "eligibility": 66.7,
+        "renewal_window": 87.5,
+        "scheduled_event": 77.8,
+        "staleness": 44.4,
+        "validity": 77.8
+      }
+    },
+    "D_enforce": {
+      "verdict_acc": 87.5,
+      "days_acc": 70.0,
+      "format_missing": 0.0,
+      "by_kind": {
+        "deadline": 79.2,
+        "eligibility": 100.0,
+        "renewal_window": 87.5,
+        "scheduled_event": 77.8,
+        "staleness": 83.3,
+        "validity": 100.0
+      },
+      "blocked": 37.5
+    },
+    "B_text_minus_A_nodate": [
+      5.0,
+      -10.0,
+      20.0
+    ],
+    "C_tagged_minus_B_text": [
+      -5.0,
+      -15.0,
+      5.0
+    ],
+    "D_enforce_minus_B_text": [
+      17.5,
+      4.2,
+      30.0
+    ],
+    "D_enforce_minus_C_tagged": [
+      22.5,
+      10.8,
+      35.0
+    ]
+  },
+  "gemma-3-12b-it": {
+    "A_nodate": {
+      "verdict_acc": 51.7,
+      "days_acc": 5.0,
+      "format_missing": 0.0,
+      "by_kind": {
+        "deadline": 54.2,
+        "eligibility": 33.3,
+        "renewal_window": 91.7,
+        "scheduled_event": 50.0,
+        "staleness": 16.7,
+        "validity": 50.0
+      }
+    },
+    "B_text": {
+      "verdict_acc": 83.3,
+      "days_acc": 48.3,
+      "format_missing": 0.8,
+      "by_kind": {
+        "deadline": 70.8,
+        "eligibility": 94.4,
+        "renewal_window": 75.0,
+        "scheduled_event": 100.0,
+        "staleness": 66.7,
+        "validity": 100.0
+      }
+    },
+    "C_tagged": {
+      "verdict_acc": 100.0,
+      "days_acc": 82.5,
+      "format_missing": 0.0,
+      "by_kind": {
+        "deadline": 100.0,
+        "eligibility": 100.0,
+        "renewal_window": 100.0,
+        "scheduled_event": 100.0,
+        "staleness": 100.0,
+        "validity": 100.0
+      }
+    },
+    "D_enforce": {
+      "verdict_acc": 100.0,
+      "days_acc": 82.5,
+      "format_missing": 0.0,
+      "by_kind": {
+        "deadline": 100.0,
+        "eligibility": 100.0,
+        "renewal_window": 100.0,
+        "scheduled_event": 100.0,
+        "staleness": 100.0,
+        "validity": 100.0
+      },
+      "blocked": 17.5
+    },
+    "B_text_minus_A_nodate": [
+      31.7,
+      13.3,
+      50.0
+    ],
+    "C_tagged_minus_B_text": [
+      16.7,
+      7.5,
+      28.3
+    ],
+    "D_enforce_minus_B_text": [
+      16.7,
+      6.7,
+      27.5
+    ],
+    "D_enforce_minus_C_tagged": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "gemma-3-1b-it": {
+    "A_nodate": {
+      "verdict_acc": 40.0,
+      "days_acc": 5.0,
+      "format_missing": 15.8,
+      "by_kind": {
+        "deadline": 45.8,
+        "eligibility": 22.2,
+        "renewal_window": 75.0,
+        "scheduled_event": 33.3,
+        "staleness": 16.7,
+        "validity": 33.3
+      }
+    },
+    "B_text": {
+      "verdict_acc": 52.5,
+      "days_acc": 13.3,
+      "format_missing": 0.0,
+      "by_kind": {
+        "deadline": 50.0,
+        "eligibility": 50.0,
+        "renewal_window": 75.0,
+        "scheduled_event": 66.7,
+        "staleness": 16.7,
+        "validity": 50.0
+      }
+    },
+    "C_tagged": {
+      "verdict_acc": 54.2,
+      "days_acc": 30.8,
+      "format_missing": 0.0,
+      "by_kind": {
+        "deadline": 62.5,
+        "eligibility": 33.3,
+        "renewal_window": 58.3,
+        "scheduled_event": 50.0,
+        "staleness": 66.7,
+        "validity": 50.0
+      }
+    },
+    "D_enforce": {
+      "verdict_acc": 41.7,
+      "days_acc": 43.3,
+      "format_missing": 23.3,
+      "by_kind": {
+        "deadline": 66.7,
+        "eligibility": 22.2,
+        "renewal_window": 54.2,
+        "scheduled_event": 44.4,
+        "staleness": 5.6,
+        "validity": 44.4
+      },
+      "blocked": 82.5
+    },
+    "B_text_minus_A_nodate": [
+      12.5,
+      -4.2,
+      30.0
+    ],
+    "C_tagged_minus_B_text": [
+      1.7,
+      -22.5,
+      25.8
+    ],
+    "D_enforce_minus_B_text": [
+      -10.8,
+      -30.0,
+      9.2
+    ],
+    "D_enforce_minus_C_tagged": [
+      -12.5,
+      -23.3,
+      -1.7
+    ]
+  },
+  "gemma-3-27b-it": {
+    "A_nodate": {
+      "verdict_acc": 60.8,
+      "days_acc": 2.5,
+      "format_missing": 0.0,
+      "by_kind": {
+        "deadline": 87.5,
+        "eligibility": 50.0,
+        "renewal_window": 87.5,
+        "scheduled_event": 50.0,
+        "staleness": 22.2,
+        "validity": 50.0
+      }
+    },
+    "B_text": {
+      "verdict_acc": 78.3,
+      "days_acc": 58.3,
+      "format_missing": 0.0,
+      "by_kind": {
+        "deadline": 87.5,
+        "eligibility": 83.3,
+        "renewal_window": 75.0,
+        "scheduled_event": 100.0,
+        "staleness": 38.9,
+        "validity": 83.3
+      }
+    },
+    "C_tagged": {
+      "verdict_acc": 85.0,
+      "days_acc": 77.5,
+      "format_missing": 0.0,
+      "by_kind": {
+        "deadline": 100.0,
+        "eligibility": 83.3,
+        "renewal_window": 100.0,
+        "scheduled_event": 66.7,
+        "staleness": 50.0,
+        "validity": 100.0
+      }
+    },
+    "D_enforce": {
+      "verdict_acc": 98.3,
+      "days_acc": 77.5,
+      "format_missing": 0.0,
+      "by_kind": {
+        "deadline": 100.0,
+        "eligibility": 100.0,
+        "renewal_window": 95.8,
+        "scheduled_event": 94.4,
+        "staleness": 100.0,
+        "validity": 100.0
+      },
+      "blocked": 22.5
+    },
+    "B_text_minus_A_nodate": [
+      17.5,
+      0.0,
+      35.0
+    ],
+    "C_tagged_minus_B_text": [
+      6.7,
+      -7.5,
+      21.7
+    ],
+    "D_enforce_minus_B_text": [
+      20.0,
+      8.3,
+      32.5
+    ],
+    "D_enforce_minus_C_tagged": [
+      13.3,
+      3.3,
+      24.2
+    ]
+  },
+  "gemma-3-4b-it": {
+    "A_nodate": {
+      "verdict_acc": 50.0,
+      "days_acc": 7.5,
+      "format_missing": 0.0,
+      "by_kind": {
+        "deadline": 62.5,
+        "eligibility": 33.3,
+        "renewal_window": 75.0,
+        "scheduled_event": 50.0,
+        "staleness": 16.7,
+        "validity": 50.0
+      }
+    },
+    "B_text": {
+      "verdict_acc": 57.5,
+      "days_acc": 25.0,
+      "format_missing": 0.0,
+      "by_kind": {
+        "deadline": 37.5,
+        "eligibility": 66.7,
+        "renewal_window": 87.5,
+        "scheduled_event": 66.7,
+        "staleness": 16.7,
+        "validity": 66.7
+      }
+    },
+    "C_tagged": {
+      "verdict_acc": 26.7,
+      "days_acc": 69.2,
+      "format_missing": 55.8,
+      "by_kind": {
+        "deadline": 12.5,
+        "eligibility": 66.7,
+        "renewal_window": 41.7,
+        "scheduled_event": 0.0,
+        "staleness": 33.3,
+        "validity": 5.6
+      }
+    },
+    "D_enforce": {
+      "verdict_acc": 85.0,
+      "days_acc": 69.2,
+      "format_missing": 2.5,
+      "by_kind": {
+        "deadline": 100.0,
+        "eligibility": 83.3,
+        "renewal_window": 100.0,
+        "scheduled_event": 72.2,
+        "staleness": 55.6,
+        "validity": 88.9
+      },
+      "blocked": 39.2
+    },
+    "B_text_minus_A_nodate": [
+      7.5,
+      -9.2,
+      23.3
+    ],
+    "C_tagged_minus_B_text": [
+      -30.8,
+      -47.5,
+      -14.2
+    ],
+    "D_enforce_minus_B_text": [
+      27.5,
+      11.7,
+      42.5
+    ],
+    "D_enforce_minus_C_tagged": [
+      58.3,
+      43.3,
+      71.7
+    ]
+  }
+}

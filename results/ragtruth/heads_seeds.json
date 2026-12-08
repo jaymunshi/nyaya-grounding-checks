@@ -1,0 +1,41 @@
+{
+  "layer": "L48",
+  "C": 0.01,
+  "runs": [
+    {
+      "seed": 0,
+      "sentence_auroc": 0.8791,
+      "response_auroc": 0.8708
+    },
+    {
+      "seed": 1,
+      "sentence_auroc": 0.877,
+      "response_auroc": 0.8735
+    },
+    {
+      "seed": 2,
+      "sentence_auroc": 0.8761,
+      "response_auroc": 0.8612
+    },
+    {
+      "seed": 3,
+      "sentence_auroc": 0.8767,
+      "response_auroc": 0.8713
+    },
+    {
+      "seed": 4,
+      "sentence_auroc": 0.8742,
+      "response_auroc": 0.869
+    }
+  ],
+  "summary": {
+    "sentence_auroc": {
+      "mean": 0.8766,
+      "sd": 0.0018
+    },
+    "response_auroc": {
+      "mean": 0.8692,
+      "sd": 0.0047
+    }
+  }
+}

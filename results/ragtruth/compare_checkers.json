@@ -1,0 +1,9 @@
+{
+  "n_common": 38,
+  "positives": 23,
+  "auroc_prompted27b": 0.809,
+  "auroc_head": 0.875,
+  "auroc_hhem": 0.435,
+  "auroc_prompted27b_all150": 0.911,
+  "auroc_hhem_all150": 0.625
+}

@@ -1,0 +1,15 @@
+{
+  "n": 2700,
+  "bacc_at_0.5": 75.27,
+  "best_thr": 0.8,
+  "bacc_best": 82.0,
+  "per_task_at_0.5": {
+    "Data2txt": 64.96,
+    "QA": 72.27,
+    "Summary": 80.81
+  },
+  "hhem_ref": {
+    "whole_best": 77.1,
+    "data2txt_whole_0.5": 58.74
+  }
+}
